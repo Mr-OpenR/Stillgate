@@ -15,9 +15,6 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       v: ${{ steps.v.outputs.v }}
-    needs: version
-    env:
-      V: ${{ needs.version.outputs.v }}
     steps:
       - uses: actions/checkout@v5
       - id: v
